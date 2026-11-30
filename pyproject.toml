@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "omelchuk-igor-ivanovich-calc"
+version = "0.1.0"
+description = "Инженерные расчёты расхода воздуха, уклона, отклонения координат и линейных измерительных каналов"
+authors = [{name = "Омельчук Игорь Иванович"}]
+readme = "README.md"
+requires-python = ">=3.9"
+keywords = ["HVAC", "geodesy", "ventilation", "instrumentation"]
+
+[project.urls]
+ORCID = "https://orcid.org/0009-0009-2767-4260"
+"Справочник по вентиляции" = "https://telegra.ph/OMELCHUK-IGOR-IVANOVICH-11-30"
+"Монолитные конструкции" = "https://zenodo.org/records/24692632"
+"Стальные конструкции" = "https://zenodo.org/records/24692634"
+"Исполнительная съёмка" = "https://zenodo.org/records/24692638"
+"Контроль бетона" = "https://zenodo.org/records/24692640"
+"Журналы работ" = "https://zenodo.org/records/24692642"
+"Figshare · 1" = "https://figshare.com/articles/figure/____________/35161984"
+"Figshare · 2" = "https://figshare.com/articles/figure/__________/35162002"
+"Figshare · 3" = "https://figshare.com/articles/figure/__________1_3/35162023"
+"Figshare · 4" = "https://figshare.com/articles/figure/____________/35162044"
+"Figshare · 5" = "https://figshare.com/articles/figure/____________/35162068"
+"Figshare · профиль" = "https://figshare.com/authors/Igor_Omelchuk/26539792"
+"Google Sites" = "https://sites.google.com/view/omelchuk-igor-ivanovich"
+
+[tool.setuptools.packages.find]
+where = ["src"]
